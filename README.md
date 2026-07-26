@@ -38,7 +38,7 @@ Passionate about building responsive websites using HTML, CSS, JavaScript and Ja
 
 ⭐ Restaurant Website
 
-⭐ Distributed Key Value Store
+
 
 ---
 
