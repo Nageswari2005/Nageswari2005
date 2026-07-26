@@ -1,4 +1,8 @@
-<h1 align="center">
+<p align="center">
+  <img src="./banner.png" alt="Velpula Nageswari Banner" width="100%">
+</p>
+
+<br><h1 align="center">
 Hi 👋, I'm Velpula Nageswari
 </h1>
 
